@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.29.12 (2026-12-04)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [dbfa7d8](https://github.com/zerocluster/datasets/commit/dbfa7d8); 👬 zdm)
+
+Compare with the previous release: [v3.29.11...v3.29.12](https://github.com/zerocluster/datasets/compare/v3.29.11...v3.29.12)
+
 ### v3.29.11 (2026-12-03)
 
 **Other changes**:
