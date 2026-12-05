@@ -1,5 +1,33 @@
 # Changelog
 
+### v3.30.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [3f32dcc](https://github.com/zerocluster/datasets/commit/3f32dcc); 👬 zdm)
+
+- \[MINOR] feat: rename env.root to env.rootDir (● [1983b8c](https://github.com/zerocluster/datasets/commit/1983b8c); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: initialize dataset worker resources with configured data directory (● [6f5dba2](https://github.com/zerocluster/datasets/commit/6f5dba2); 👬 zdm)
+
+- \[PATCH] fix: use environment API to create data directory (● [3974de7](https://github.com/zerocluster/datasets/commit/3974de7); 👬 zdm)
+
+- \[PATCH] fix: use fs.promises (● [7e67e5b](https://github.com/zerocluster/datasets/commit/7e67e5b); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: defer datasets resource initialization to component init (● [9f1871c](https://github.com/zerocluster/datasets/commit/9f1871c); 👬 zdm)
+
+- \[PATCH] refactor: encapsulate dataset coordinate implementations in classes (● [bc179dd](https://github.com/zerocluster/datasets/commit/bc179dd); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [bee1855](https://github.com/zerocluster/datasets/commit/bee1855), [faf35a5](https://github.com/zerocluster/datasets/commit/faf35a5); 👬 zdm)
+
+Compare with the previous release: [v3.29.12...v3.30.0](https://github.com/zerocluster/datasets/compare/v3.29.12...v3.30.0)
+
 ### v3.29.12 (2026-12-04)
 
 **Other changes**:
