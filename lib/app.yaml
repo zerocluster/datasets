@@ -12,4 +12,4 @@ defaultService: main
 
 components:
   env:
-    name: datasets
+    appName: datasets
