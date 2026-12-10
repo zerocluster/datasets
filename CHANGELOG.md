@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.30.1 (2026-12-10)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix api init hooks (● [cf5e6ca](https://github.com/zerocluster/datasets/commit/cf5e6ca); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [d4c0d7d](https://github.com/zerocluster/datasets/commit/d4c0d7d); 👬 zdm)
+
+Compare with the previous release: [v3.30.0...v3.30.1](https://github.com/zerocluster/datasets/compare/v3.30.0...v3.30.1)
+
 ### v3.30.0 (2026-12-05)
 
 **New features**:
