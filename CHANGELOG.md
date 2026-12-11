@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.30.3 (2026-12-11)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ee97deb](https://github.com/zerocluster/datasets/commit/ee97deb); 👬 zdm)
+
+Compare with the previous release: [v3.30.2...v3.30.3](https://github.com/zerocluster/datasets/compare/v3.30.2...v3.30.3)
+
 ### v3.30.2 (2026-12-11)
 
 **Other changes**:
