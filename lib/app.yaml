@@ -3,10 +3,12 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       datasets: true
       rpc: true
       threads: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
