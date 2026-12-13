@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.30.5 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [76ec95d](https://github.com/zerocluster/datasets/commit/76ec95d); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ca3eb97](https://github.com/zerocluster/datasets/commit/ca3eb97); 👬 zdm)
+
+Compare with the previous release: [v3.30.4...v3.30.5](https://github.com/zerocluster/datasets/compare/v3.30.4...v3.30.5)
+
 ### v3.30.4 (2026-12-12)
 
 **Code refactoring**:
