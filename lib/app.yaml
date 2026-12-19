@@ -1,7 +1,7 @@
 dependencies:
   - "@corejslib/app"
 
-environments:
+configurations:
   default:
     requiredComponents:
       datasets: true
@@ -10,7 +10,7 @@ environments:
 
     components: ~
 
-defaultEnvironmentName: default
+defaultConfigurationName: default
 
 components:
   env:
