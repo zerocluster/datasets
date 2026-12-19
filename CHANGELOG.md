@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.30.12 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [9daf2b5](https://github.com/zerocluster/datasets/commit/9daf2b5); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [d2095c9](https://github.com/zerocluster/datasets/commit/d2095c9), [ef83f70](https://github.com/zerocluster/datasets/commit/ef83f70); 👬 zdm)
+
+Compare with the previous release: [v3.30.11...v3.30.12](https://github.com/zerocluster/datasets/compare/v3.30.11...v3.30.12)
+
 ### v3.30.11 (2026-12-18)
 
 **Other changes**:
