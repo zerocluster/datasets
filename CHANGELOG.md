@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.30.18 (2027-01-02)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [30e1d07](https://github.com/zerocluster/datasets/commit/30e1d07); 👬 zdm)
+
+Compare with the previous release: [v3.30.17...v3.30.18](https://github.com/zerocluster/datasets/compare/v3.30.17...v3.30.18)
+
 ### v3.30.17 (2026-12-31)
 
 **Other changes**:
